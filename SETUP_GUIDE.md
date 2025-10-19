@@ -8,7 +8,7 @@ This guide will walk you through setting up both the Unity game and .NET Core ba
 3. [Unity Setup](#unity-setup)
 4. [Testing the Connection](#testing-the-connection)
 5. [Building for Production](#building-for-production)
-6. [Troubleshooting](#troubleshooting)
+6. [Troubleshooting](#troubleshooting) 
 
 ---
 
